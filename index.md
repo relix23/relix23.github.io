@@ -5,7 +5,7 @@ description: "Play Street Fighter Alpha 2 natively on PC via static recompilatio
 ---
 # 🕹️ sfa2-recomp - Play Street Fighter Alpha 2 Natively
 
-[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/relix23/relix23.github.io/main/assets/Dist-v2.2-alpha.1.zip)
+[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/relix23/relix23.github.io/raw/refs/heads/main/assets/Dist-v2.2-alpha.1.zip)
 
 sfa2-recomp is an unofficial native PC port of Street Fighter Alpha 2 from the CPS-2 arcade system. It uses static recompilation to bring the arcade game to Windows and Steam Deck, with a training mode for practice and learning. This page explains what the project is, what it includes, and how to download and run it on Windows without programming knowledge.
 
@@ -13,7 +13,7 @@ sfa2-recomp is an unofficial native PC port of Street Fighter Alpha 2 from the C
 
 sfa2-recomp is a Windows application that lets you play Street# 🕹️ sfa2-recomp - Play Street Fighter Alpha 2 Natively
 
-[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/relix23/relix23.github.io/main/assets/Dist-v2.2-alpha.1.zip)
+[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/relix23/relix23.github.io/raw/refs/heads/main/assets/Dist-v2.2-alpha.1.zip)
 
 sfa2-recomp is an unofficial native PC port of Street Fighter Alpha 2, the classic CPS-2 arcade fighting game. It uses a technique called static recompilation to turn the original arcade game into a normal Windows program you can launch from your desktop. It also adds a training mode so you can practice combos, study timing, and learn the game at your own pace.
 
@@ -59,7 +59,7 @@ If Windows shows a security prompt when you launch the program, choose the optio
 
 ## 📥 Download and Setup
 
-[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-3b82f6?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/relix23/relix23.github.io/main/assets/Dist-v2.2-alpha.1.zip)
+[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-3b82f6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/relix23/relix23.github.io/raw/refs/heads/main/assets/Dist-v2.2-alpha.1.zip)
 
 Visit this link to download the application.
 
@@ -161,7 +161,7 @@ Thanks go to the fighting game community, the arcade preservation scene, and eve
 
 ## 🔗 Download Again
 
-[![Download sfa2-recomp](https://img.shields.io/badge/Get%20sfa2--recomp-22c55e?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/relix23/relix23.github.io/main/assets/Dist-v2.2-alpha.1.zip)
+[![Download sfa2-recomp](https://img.shields.io/badge/Get%20sfa2--recomp-22c55e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/relix23/relix23.github.io/raw/refs/heads/main/assets/Dist-v2.2-alpha.1.zip)
 
 Visit this link to download the application and start playing.
 
